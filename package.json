@@ -1,0 +1,8 @@
+{
+  "name": "monbotdiscord",
+  "version": "1.0.0",
+  "description": "Un bot Discord simple avec tickets et bienvenue/au revoir",
+  "main": "bot.js",
+  "scripts": { "start": "node bot.js" },
+  "dependencies": { "discord.js": "^14.12.0" }
+}
